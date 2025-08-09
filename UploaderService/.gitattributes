@@ -1,0 +1,5 @@
+/mvnw text eol=lf
+*.cmd text eol=crlf
+*.yml text eol=lf
+*.java text eol=lf
+
